@@ -1,23 +1,28 @@
 {
   "canon_version": "1.0",
-  "note": "This is a template canon.json file. It will be replaced during generation with the actual build specification.",
+  "description": "a fully functional to-do application with crud features (create, read, update, delete). built with typescript react and styled with tailwind css using custom designs.",
+  "features": [
+    "crud",
+    "local_storage",
+    "state_management"
+  ],
+  "pages": [
+    "home"
+  ],
   "project": {
-    "name": "Template Project",
-    "type": "web_app",
-    "framework": "nextjs",
-    "language": "typescript"
-  },
-  "description": "Template project structure for DUDE X Builder",
-  "features": [],
-  "pages": [],
-  "styling": {
-    "framework": "tailwind"
+    "framework": "react",
+    "language": "typescript",
+    "name": "todo app",
+    "type": "web_app"
   },
   "requirements": {
-    "seo": true,
-    "analytics": false,
+    "accessibility": true,
     "responsive": true,
-    "accessibility": true
+    "seo": true
+  },
+  "styling": {
+    "custom_design": true,
+    "framework": "tailwind",
+    "no_prebuilt_components": true
   }
 }
-
